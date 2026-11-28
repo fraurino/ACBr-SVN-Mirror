@@ -2,7 +2,7 @@
 
 > **Espelho comunitário não oficial.** Este índice contém somente títulos e links públicos. Não reproduz mensagens nem representa orientação oficial do Projeto ACBr.
 
-Última consulta: **2026-11-28 07:53 UTC** · Categorias descobertas: **118** · Tópicos indexados: **1584**.
+Última consulta: **2026-11-28 20:09 UTC** · Categorias descobertas: **118** · Tópicos indexados: **1584**.
 
 ## Categorias públicas
 
@@ -1171,7 +1171,7 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [PIX - PSP CRESOL](https://www.projetoacbr.com.br/forum/topic/94791-pix-psp-cresol/) — [categoria](https://www.projetoacbr.com.br/forum/forum/95-d%C3%BAvidas-sobre-pix/)
 - [EMBARCADERO](https://www.projetoacbr.com.br/forum/topic/94797-embarcadero/) — [categoria](https://www.projetoacbr.com.br/forum/forum/12-object-pascal-delphi-lazarus/)
 - [Evento de Cancelamento da Conciliação Financeira - ECONF](https://www.projetoacbr.com.br/forum/topic/94802-evento-de-cancelamento-da-concilia%C3%A7%C3%A3o-financeira-econf/) — [categoria](https://www.projetoacbr.com.br/forum/forum/49-nfc-e-nota-fiscal-do-consumidor-eletr%C3%B4nica/)
-- [\[ACBR-9885\]\[NFSeX\]\[Giss 2.04\] Rejeição E160 – writer não gera <indTotTrib> no grupo totTrib (patch proposto)](https://www.projetoacbr.com.br/forum/topic/94818-acbr-9885nfsexgiss-204-rejei%C3%A7%C3%A3o-e160-%E2%80%93-writer-n%C3%A3o-gera-no-grupo-tottrib-patch-proposto/) — [categoria](https://www.projetoacbr.com.br/forum/forum/57-acbrdfe/)
+- [\[ACBR-9885\]\[NFSeX\]\[Giss 2.04\] Rejeição E160 – writer não gera <indTotTrib> no grupo totTrib (patch proposto)](https://www.projetoacbr.com.br/forum/topic/94818-acbr-9885nfsexgiss-204-rejei%C3%A7%C3%A3o-e160-%E2%80%93-writer-n%C3%A3o-gera-no-grupo-tottrib-patch-proposto/) — [categoria](https://www.projetoacbr.com.br/forum/forum/36-acbrnfse/)
 - [Emissor de Nfse](https://www.projetoacbr.com.br/forum/topic/94824-emissor-de-nfse/) — [categoria](https://www.projetoacbr.com.br/forum/forum/14-classificados/)
 - [\[ACBrLibNFSe\] Correção: Access Violation/SIGSEGV em TratarRetornoEmitir (Centi.Provider.pas) — Items\['Id'\] sem nil-check](https://www.projetoacbr.com.br/forum/topic/94838-acbrlibnfse-corre%C3%A7%C3%A3o-access-violationsigsegv-em-tratarretornoemitir-centiproviderpas-%E2%80%94-itemsid-sem-nil-check/) — [categoria](https://www.projetoacbr.com.br/forum/forum/78-acbrlibposprinter/)
 - [ACBrLibBPe](https://www.projetoacbr.com.br/forum/topic/94849-acbrlibbpe/) — [categoria](https://www.projetoacbr.com.br/forum/forum/76-acbrlib/)
@@ -1401,7 +1401,7 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [Novo componente: TACBrShoppingPrecos (paleta ACBrTCP)](https://www.projetoacbr.com.br/forum/topic/96217-novo-componente-tacbrshoppingprecos-paleta-acbrtcp/) — [categoria](https://www.projetoacbr.com.br/forum/forum/35-not%C3%ADcias-do-acbr/)
 - [\[ACBR-10307\] Beberibe/CE — Emissão de NFS-e via API pŕopria SpeedGov](https://www.projetoacbr.com.br/forum/topic/96222-acbr-10307-beberibece-%E2%80%94-emiss%C3%A3o-de-nfs-e-via-api-p%C5%95opria-speedgov/) — [categoria](https://www.projetoacbr.com.br/forum/forum/36-acbrnfse/)
 - [Nova integração de cidade NFS-e - Buriticupu/MA](https://www.projetoacbr.com.br/forum/topic/96225-nova-integra%C3%A7%C3%A3o-de-cidade-nfs-e-buriticupuma/) — [categoria](https://www.projetoacbr.com.br/forum/forum/100-duvidas-gerais-acbr-api/)
-- [Duvida sobre configuração NFSeX](https://www.projetoacbr.com.br/forum/topic/96226-duvida-sobre-configura%C3%A7%C3%A3o-nfsex/) — [categoria](https://www.projetoacbr.com.br/forum/forum/36-acbrnfse/)
+- [Duvida sobre configuração NFSeX](https://www.projetoacbr.com.br/forum/topic/96226-duvida-sobre-configura%C3%A7%C3%A3o-nfsex/) — [categoria](https://www.projetoacbr.com.br/forum/forum/57-acbrdfe/)
 - [\[ACBR-10320\] Ajuste Retorno Boleto Hibrido Siccob V3](https://www.projetoacbr.com.br/forum/topic/96228-acbr-10320-ajuste-retorno-boleto-hibrido-siccob-v3/) — [categoria](https://www.projetoacbr.com.br/forum/forum/8-acbrboleto/)
 - [\[ACBR-10318\] S-2200, S-2206: inclusão dos códigos 13 a 19 no tpJornada (Tipo de Jornada)](https://www.projetoacbr.com.br/forum/topic/96229-acbr-10318-s-2200-s-2206-inclus%C3%A3o-dos-c%C3%B3digos-13-a-19-no-tpjornada-tipo-de-jornada/) — [categoria](https://www.projetoacbr.com.br/forum/forum/58-acbrtxt/)
 - [\[ACBR-10321\] CT-e Simplificado: IBSCBSTot sai sem gIBS/gCBS quando os valores são zero](https://www.projetoacbr.com.br/forum/topic/96230-acbr-10321-ct-e-simplificado-ibscbstot-sai-sem-gibsgcbs-quando-os-valores-s%C3%A3o-zero/) — [categoria](https://www.projetoacbr.com.br/forum/forum/6-acbrcte/)

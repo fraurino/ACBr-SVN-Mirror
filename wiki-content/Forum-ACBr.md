@@ -2,7 +2,7 @@
 
 > **Espelho comunitário não oficial.** Este índice contém somente títulos e links públicos. Não reproduz mensagens nem representa orientação oficial do Projeto ACBr.
 
-Última consulta: **2026-12-06 07:39 UTC** · Categorias descobertas: **118** · Tópicos indexados: **1686**.
+Última consulta: **2026-12-06 20:35 UTC** · Categorias descobertas: **118** · Tópicos indexados: **1686**.
 
 ## Categorias públicas
 
@@ -1433,8 +1433,8 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [Publicada Nota Técnica adicionando na NF-e novos campos e regras de validação relacionados a Reforma Tributária (NT2025.002 v1.60)](https://www.projetoacbr.com.br/forum/topic/96441-publicada-nota-t%C3%A9cnica-adicionando-na-nf-e-novos-campos-e-regras-de-valida%C3%A7%C3%A3o-relacionados-a-reforma-tribut%C3%A1ria-nt2025002-v160/) — [categoria](https://www.projetoacbr.com.br/forum/forum/37-f%C3%B3rum-aberto-acbr/)
 - [NFS-e Nacional (provedor padrao): DPS autorizada pela prefeitura, mas API retorna status "erro" e não cancela - Santa Rita de Minas/MG](https://www.projetoacbr.com.br/forum/topic/96444-nfs-e-nacional-provedor-padrao-dps-autorizada-pela-prefeitura-mas-api-retorna-status-erro-e-n%C3%A3o-cancela-santa-rita-de-minasmg/) — [categoria](https://www.projetoacbr.com.br/forum/forum/99-acbr-api/)
 - [Qual valor da Nota será apresentado na DANFE em 2027?](https://www.projetoacbr.com.br/forum/topic/96445-qual-valor-da-nota-ser%C3%A1-apresentado-na-danfe-em-2027/) — [categoria](https://www.projetoacbr.com.br/forum/forum/49-nfc-e-nota-fiscal-do-consumidor-eletr%C3%B4nica/)
-- [Redução Z Daruma](https://www.projetoacbr.com.br/forum/topic/9723-redu%C3%A7%C3%A3o-z-daruma/) — [categoria](https://www.projetoacbr.com.br/forum/forum/43-vb6-activex/)
 - [DANFSe Fortes Padrão Nacional não imprime a Descrição do Serviço quando o xTribNac tem uma linha (r49386)](https://www.projetoacbr.com.br/forum/topic/96447-danfse-fortes-padr%C3%A3o-nacional-n%C3%A3o-imprime-a-descri%C3%A7%C3%A3o-do-servi%C3%A7o-quando-o-xtribnac-tem-uma-linha-r49386/) — [categoria](https://www.projetoacbr.com.br/forum/forum/57-acbrdfe/)
+- [Redução Z Daruma](https://www.projetoacbr.com.br/forum/topic/9723-redu%C3%A7%C3%A3o-z-daruma/) — [categoria](https://www.projetoacbr.com.br/forum/forum/43-vb6-activex/)
 - [Duvida sobre configuração NFSeX](https://www.projetoacbr.com.br/forum/topic/96226-duvida-sobre-configura%C3%A7%C3%A3o-nfsex/) — [categoria](https://www.projetoacbr.com.br/forum/forum/36-acbrnfse/)
 - [\[ACBR-10368\] DANFC-e FPDF com acentos quebrados ("SÃ£o") em Lazarus/FPC (Windows e Linux) – correção em 1 arquivo](https://www.projetoacbr.com.br/forum/topic/96136-acbr-10368-danfc-e-fpdf-com-acentos-quebrados-s%C3%A3%C2%A3o-em-lazarusfpc-windows-e-linux-%E2%80%93-corre%C3%A7%C3%A3o-em-1-arquivo/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
 - [Boas novas para a comunidade ACBr - Disponível novo componente ACBrNFeABI!](https://www.projetoacbr.com.br/forum/topic/96199-boas-novas-para-a-comunidade-acbr-dispon%C3%ADvel-novo-componente-acbrnfeabi/) — [categoria](https://www.projetoacbr.com.br/forum/forum/35-not%C3%ADcias-do-acbr/)

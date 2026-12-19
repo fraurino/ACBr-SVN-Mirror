@@ -2,7 +2,7 @@
 
 > **Espelho comunitário não oficial.** Este índice contém somente títulos e links públicos. Não reproduz mensagens nem representa orientação oficial do Projeto ACBr.
 
-Última consulta: **2026-12-19 17:09 UTC** · Categorias descobertas: **118** · Tópicos indexados: **1929**.
+Última consulta: **2026-12-19 21:22 UTC** · Categorias descobertas: **118** · Tópicos indexados: **1929**.
 
 ## Categorias públicas
 
@@ -976,6 +976,7 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [Correção para travamento no TACBrLCB: timeout e proteção contra reentrada configuráveis](https://www.projetoacbr.com.br/forum/topic/93527-corre%C3%A7%C3%A3o-para-travamento-no-tacbrlcb-timeout-e-prote%C3%A7%C3%A3o-contra-reentrada-configur%C3%A1veis/) — [categoria](https://www.projetoacbr.com.br/forum/forum/7-acbrserial/)
 - [\[ACBR-9649\] \[Pix Automático\] Campo loc da recorrência trunca id de location grande (Integer → deveria ser Int64)](https://www.projetoacbr.com.br/forum/topic/93564-acbr-9649-pix-autom%C3%A1tico-campo-loc-da-recorr%C3%AAncia-trunca-id-de-location-grande-integer-%E2%86%92-deveria-ser-int64/) — [categoria](https://www.projetoacbr.com.br/forum/forum/95-d%C3%BAvidas-sobre-pix/)
 - [ACBrLibCIOT](https://www.projetoacbr.com.br/forum/topic/93575-acbrlibciot/) — [categoria](https://www.projetoacbr.com.br/forum/forum/76-acbrlib/)
+- [Desvendando mistério: Consulta NFe Saídas](https://www.projetoacbr.com.br/forum/topic/93607-desvendando-mist%C3%A9rio-consulta-nfe-sa%C3%ADdas/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
 - [\[ACBR-10095\] ACBR Ponto - Arquivo AEJ não gera com o delimitador](https://www.projetoacbr.com.br/forum/topic/93608-acbr-10095-acbr-ponto-arquivo-aej-n%C3%A3o-gera-com-o-delimitador/) — [categoria](https://www.projetoacbr.com.br/forum/forum/18-outros-acbrlfd-acbrsef2-etc/)
 - [ACBrLibCIOT - Problema no download](https://www.projetoacbr.com.br/forum/topic/93622-acbrlibciot-problema-no-download/) — [categoria](https://www.projetoacbr.com.br/forum/forum/76-acbrlib/)
 - [ACBrMail AddAttachment](https://www.projetoacbr.com.br/forum/topic/93630-acbrmail-addattachment/) — [categoria](https://www.projetoacbr.com.br/forum/forum/11-acbrtcp/)
@@ -1332,7 +1333,6 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [531 : Valor a receber deve ser menor ou igual Valor da Prestação.](https://www.projetoacbr.com.br/forum/topic/96678-531-valor-a-receber-deve-ser-menor-ou-igual-valor-da-presta%C3%A7%C3%A3o/) — [categoria](https://www.projetoacbr.com.br/forum/forum/6-acbrcte/)
 - [rejeicao vpag diferente do total da nota - nfce](https://www.projetoacbr.com.br/forum/topic/96679-rejeicao-vpag-diferente-do-total-da-nota-nfce/) — [categoria](https://www.projetoacbr.com.br/forum/forum/49-nfc-e-nota-fiscal-do-consumidor-eletr%C3%B4nica/)
 - [\[ACBR-10488\] Impressão danfe no layout novo](https://www.projetoacbr.com.br/forum/topic/96682-acbr-10488-impress%C3%A3o-danfe-no-layout-novo/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
-- [Tags IBS CBS no Danfe](https://www.projetoacbr.com.br/forum/topic/96688-tags-ibs-cbs-no-danfe/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
 - [\[ACBR-10487\] Contribuição: Não aplicava configurações de proxy](https://www.projetoacbr.com.br/forum/topic/96689-acbr-10487-contribui%C3%A7%C3%A3o-n%C3%A3o-aplicava-configura%C3%A7%C3%B5es-de-proxy/) — [categoria](https://www.projetoacbr.com.br/forum/forum/8-acbrboleto/)
 - [Base icms - ibs/cbs](https://www.projetoacbr.com.br/forum/topic/96690-base-icms-ibscbs/) — [categoria](https://www.projetoacbr.com.br/forum/forum/62-outros-assuntos/)
 - [Erro de Homologação no Paraná NFc-e não pode referenciar documento fiscal. \[nltem1\]](https://www.projetoacbr.com.br/forum/topic/96692-erro-de-homologa%C3%A7%C3%A3o-no-paran%C3%A1-nfc-e-n%C3%A3o-pode-referenciar-documento-fiscal-nltem1/) — [categoria](https://www.projetoacbr.com.br/forum/forum/49-nfc-e-nota-fiscal-do-consumidor-eletr%C3%B4nica/)
@@ -1388,6 +1388,7 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [Erro de schemas após atualização do ACBr](https://www.projetoacbr.com.br/forum/topic/96804-erro-de-schemas-ap%C3%B3s-atualiza%C3%A7%C3%A3o-do-acbr/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
 - [Reforma tributária - Impressão DANFE NT2026.010 v1.10](https://www.projetoacbr.com.br/forum/topic/96805-reforma-tribut%C3%A1ria-impress%C3%A3o-danfe-nt2026010-v110/) — [categoria](https://www.projetoacbr.com.br/forum/forum/37-f%C3%B3rum-aberto-acbr/)
 - [Redução Z Daruma](https://www.projetoacbr.com.br/forum/topic/9723-redu%C3%A7%C3%A3o-z-daruma/) — [categoria](https://www.projetoacbr.com.br/forum/forum/43-vb6-activex/)
+- [Tags IBS CBS no Danfe](https://www.projetoacbr.com.br/forum/topic/96688-tags-ibs-cbs-no-danfe/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
 - [Erro no Evento de Cancelamento NFe -> Sessão "NFe\_.A\_P", não encontrada no arquivo "ACBrNFeServicos"](https://www.projetoacbr.com.br/forum/topic/95803-erro-no-evento-de-cancelamento-nfe-sess%C3%A3o-nfe_a_p-n%C3%A3o-encontrada-no-arquivo-acbrnfeservicos/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
 - [Instalação ACBr](https://www.projetoacbr.com.br/forum/topic/95877-instala%C3%A7%C3%A3o-acbr/) — [categoria](https://www.projetoacbr.com.br/forum/forum/3-d%C3%BAvidas-gerais-sobre-o-acbr/)
 - [falha na validação da nota: xxxxx](https://www.projetoacbr.com.br/forum/topic/87385-falha-na-valida%C3%A7%C3%A3o-da-nota-xxxxx/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
@@ -2039,7 +2040,6 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [NFSe do Simples de todos os municipios para Provedor Nacional - Sugestão](https://www.projetoacbr.com.br/forum/topic/95884-nfse-do-simples-de-todos-os-municipios-para-provedor-nacional-sugest%C3%A3o/) — [categoria](https://www.projetoacbr.com.br/forum/forum/36-acbrnfse/)
 - [ENDEREÇO DO WEBSERVICE EFD REINF HOMOLOGAÇÃO](https://www.projetoacbr.com.br/forum/topic/75172-endere%C3%A7o-do-webservice-efd-reinf-homologa%C3%A7%C3%A3o/) — [categoria](https://www.projetoacbr.com.br/forum/forum/70-acbr-reinf/)
 - [975 - Obrigatoria a informacao do identificador do CSRT e do Hash do CSRT](https://www.projetoacbr.com.br/forum/topic/91132-975-obrigatoria-a-informacao-do-identificador-do-csrt-e-do-hash-do-csrt/) — [categoria](https://www.projetoacbr.com.br/forum/forum/3-d%C3%BAvidas-gerais-sobre-o-acbr/)
-- [Desvendando mistério: Consulta NFe Saídas](https://www.projetoacbr.com.br/forum/topic/93607-desvendando-mist%C3%A9rio-consulta-nfe-sa%C3%ADdas/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
 - [Divergência de layout (corte) na impressão do Evento de NF-e em relação ao DANFE Normal (Falta de AdjustableMargins no Fortes Reports)](https://www.projetoacbr.com.br/forum/topic/95760-diverg%C3%AAncia-de-layout-corte-na-impress%C3%A3o-do-evento-de-nf-e-em-rela%C3%A7%C3%A3o-ao-danfe-normal-falta-de-adjustablemargins-no-fortes-reports/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
 - [NFe do simples nacional com a reforma tributária](https://www.projetoacbr.com.br/forum/topic/88394-nfe-do-simples-nacional-com-a-reforma-tribut%C3%A1ria/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
 - [\[ACBR-8635\] Goiânia-GO., nova alteração layout em 2026 (de Abrasf\_204 para PadrãoNacional\_101)](https://www.projetoacbr.com.br/forum/topic/88545-acbr-8635-goi%C3%A2nia-go-nova-altera%C3%A7%C3%A3o-layout-em-2026-de-abrasf_204-para-padr%C3%A3onacional_101/) — [categoria](https://www.projetoacbr.com.br/forum/forum/36-acbrnfse/)

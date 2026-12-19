@@ -2,7 +2,7 @@
 
 > **Espelho comunitário não oficial.** Este índice contém somente títulos e links públicos. Não reproduz mensagens nem representa orientação oficial do Projeto ACBr.
 
-Última consulta: **2026-12-19 12:15 UTC** · Categorias descobertas: **118** · Tópicos indexados: **1929**.
+Última consulta: **2026-12-19 17:09 UTC** · Categorias descobertas: **118** · Tópicos indexados: **1929**.
 
 ## Categorias públicas
 
@@ -1386,8 +1386,8 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [DANFE NF-e (55) adequado à NT 2026.010 v1.10 sendo implementado nas soluções ACBr!](https://www.projetoacbr.com.br/forum/topic/96798-danfe-nf-e-55-adequado-%C3%A0-nt-2026010-v110-sendo-implementado-nas-solu%C3%A7%C3%B5es-acbr/) — [categoria](https://www.projetoacbr.com.br/forum/forum/35-not%C3%ADcias-do-acbr/)
 - [CTe Simplificado esta imprimindo o valor do servico e receber 999999 sendo que o xml esta correto](https://www.projetoacbr.com.br/forum/topic/96800-cte-simplificado-esta-imprimindo-o-valor-do-servico-e-receber-999999-sendo-que-o-xml-esta-correto/) — [categoria](https://www.projetoacbr.com.br/forum/forum/6-acbrcte/)
 - [Erro de schemas após atualização do ACBr](https://www.projetoacbr.com.br/forum/topic/96804-erro-de-schemas-ap%C3%B3s-atualiza%C3%A7%C3%A3o-do-acbr/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
-- [Redução Z Daruma](https://www.projetoacbr.com.br/forum/topic/9723-redu%C3%A7%C3%A3o-z-daruma/) — [categoria](https://www.projetoacbr.com.br/forum/forum/43-vb6-activex/)
 - [Reforma tributária - Impressão DANFE NT2026.010 v1.10](https://www.projetoacbr.com.br/forum/topic/96805-reforma-tribut%C3%A1ria-impress%C3%A3o-danfe-nt2026010-v110/) — [categoria](https://www.projetoacbr.com.br/forum/forum/37-f%C3%B3rum-aberto-acbr/)
+- [Redução Z Daruma](https://www.projetoacbr.com.br/forum/topic/9723-redu%C3%A7%C3%A3o-z-daruma/) — [categoria](https://www.projetoacbr.com.br/forum/forum/43-vb6-activex/)
 - [Erro no Evento de Cancelamento NFe -> Sessão "NFe\_.A\_P", não encontrada no arquivo "ACBrNFeServicos"](https://www.projetoacbr.com.br/forum/topic/95803-erro-no-evento-de-cancelamento-nfe-sess%C3%A3o-nfe_a_p-n%C3%A3o-encontrada-no-arquivo-acbrnfeservicos/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
 - [Instalação ACBr](https://www.projetoacbr.com.br/forum/topic/95877-instala%C3%A7%C3%A3o-acbr/) — [categoria](https://www.projetoacbr.com.br/forum/forum/3-d%C3%BAvidas-gerais-sobre-o-acbr/)
 - [falha na validação da nota: xxxxx](https://www.projetoacbr.com.br/forum/topic/87385-falha-na-valida%C3%A7%C3%A3o-da-nota-xxxxx/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)

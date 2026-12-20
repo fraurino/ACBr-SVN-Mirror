@@ -2,7 +2,7 @@
 
 > **Espelho comunitário não oficial.** Este índice contém somente títulos e links públicos. Não reproduz mensagens nem representa orientação oficial do Projeto ACBr.
 
-Última consulta: **2026-12-19 21:22 UTC** · Categorias descobertas: **118** · Tópicos indexados: **1929**.
+Última consulta: **2026-12-20 05:06 UTC** · Categorias descobertas: **118** · Tópicos indexados: **1929**.
 
 ## Categorias públicas
 

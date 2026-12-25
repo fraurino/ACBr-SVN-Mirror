@@ -2,7 +2,7 @@
 
 > **Espelho comunitário não oficial.** Este índice contém somente títulos e links públicos. Não reproduz mensagens nem representa orientação oficial do Projeto ACBr.
 
-Última consulta: **2026-12-25 13:53 UTC** · Categorias descobertas: **118** · Tópicos indexados: **2027**.
+Última consulta: **2026-12-25 22:58 UTC** · Categorias descobertas: **118** · Tópicos indexados: **2027**.
 
 ## Categorias públicas
 
@@ -1386,8 +1386,8 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [Publicada Nota Técnica adicionando campos de valor final na BPe (NT 2027.001 v1.00)](https://www.projetoacbr.com.br/forum/topic/96927-publicada-nota-t%C3%A9cnica-adicionando-campos-de-valor-final-na-bpe-nt-2027001-v100/) — [categoria](https://www.projetoacbr.com.br/forum/forum/35-not%C3%ADcias-do-acbr/)
 - [Publicada Nota Técnica adicionando campos de valor final na CTe (NT 2027.001 v1.00)](https://www.projetoacbr.com.br/forum/topic/96928-publicada-nota-t%C3%A9cnica-adicionando-campos-de-valor-final-na-cte-nt-2027001-v100/) — [categoria](https://www.projetoacbr.com.br/forum/forum/35-not%C3%ADcias-do-acbr/)
 - [Publicado Informe Técnico adicionando novo cClassTrib para múltiplos DF-es (IT 2027.001 v1.00)](https://www.projetoacbr.com.br/forum/topic/96929-publicado-informe-t%C3%A9cnico-adicionando-novo-cclasstrib-para-m%C3%BAltiplos-df-es-it-2027001-v100/) — [categoria](https://www.projetoacbr.com.br/forum/forum/37-f%C3%B3rum-aberto-acbr/)
-- [Redução Z Daruma](https://www.projetoacbr.com.br/forum/topic/9723-redu%C3%A7%C3%A3o-z-daruma/) — [categoria](https://www.projetoacbr.com.br/forum/forum/43-vb6-activex/)
 - [Banco de produtos com GTIN, NCM e sugestão de IBS/CBS para importar no seu PDV/ERP](https://www.projetoacbr.com.br/forum/topic/96931-banco-de-produtos-com-gtin-ncm-e-sugest%C3%A3o-de-ibscbs-para-importar-no-seu-pdverp/) — [categoria](https://www.projetoacbr.com.br/forum/forum/62-outros-assuntos/)
+- [Redução Z Daruma](https://www.projetoacbr.com.br/forum/topic/9723-redu%C3%A7%C3%A3o-z-daruma/) — [categoria](https://www.projetoacbr.com.br/forum/forum/43-vb6-activex/)
 - [Emissor de Nfse](https://www.projetoacbr.com.br/forum/topic/94824-emissor-de-nfse/) — [categoria](https://www.projetoacbr.com.br/forum/forum/14-classificados/)
 - [Nova integração com o C6: emissão de Boletos Híbridos já está disponivel para testes.](https://www.projetoacbr.com.br/forum/topic/94397-nova-integra%C3%A7%C3%A3o-com-o-c6-emiss%C3%A3o-de-boletos-h%C3%ADbridos-j%C3%A1-est%C3%A1-disponivel-para-testes/) — [categoria](https://www.projetoacbr.com.br/forum/forum/35-not%C3%ADcias-do-acbr/)
 - [DANFe com as informações da Reforma Tributária sendo implementado nas soluções ACBr!](https://www.projetoacbr.com.br/forum/topic/95527-danfe-com-as-informa%C3%A7%C3%B5es-da-reforma-tribut%C3%A1ria-sendo-implementado-nas-solu%C3%A7%C3%B5es-acbr/) — [categoria](https://www.projetoacbr.com.br/forum/forum/35-not%C3%ADcias-do-acbr/)

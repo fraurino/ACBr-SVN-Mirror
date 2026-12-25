@@ -2,7 +2,7 @@
 
 > **Espelho comunitário não oficial.** Este índice contém somente títulos e links públicos. Não reproduz mensagens nem representa orientação oficial do Projeto ACBr.
 
-Última consulta: **2026-12-25 06:06 UTC** · Categorias descobertas: **118** · Tópicos indexados: **2026**.
+Última consulta: **2026-12-25 13:53 UTC** · Categorias descobertas: **118** · Tópicos indexados: **2027**.
 
 ## Categorias públicas
 
@@ -1058,7 +1058,6 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [\[ACBR-9859\] CONTRIBUICAO - Novo componente ACBrFPopular](https://www.projetoacbr.com.br/forum/topic/94775-acbr-9859-contribuicao-novo-componente-acbrfpopular/) — [categoria](https://www.projetoacbr.com.br/forum/forum/11-acbrtcp/)
 - [PIX - PSP CRESOL](https://www.projetoacbr.com.br/forum/topic/94791-pix-psp-cresol/) — [categoria](https://www.projetoacbr.com.br/forum/forum/95-d%C3%BAvidas-sobre-pix/)
 - [EMBARCADERO](https://www.projetoacbr.com.br/forum/topic/94797-embarcadero/) — [categoria](https://www.projetoacbr.com.br/forum/forum/12-object-pascal-delphi-lazarus/)
-- [Emissor de Nfse](https://www.projetoacbr.com.br/forum/topic/94824-emissor-de-nfse/) — [categoria](https://www.projetoacbr.com.br/forum/forum/14-classificados/)
 - [\[ACBrLibNFSe\] Correção: Access Violation/SIGSEGV em TratarRetornoEmitir (Centi.Provider.pas) — Items\['Id'\] sem nil-check](https://www.projetoacbr.com.br/forum/topic/94838-acbrlibnfse-corre%C3%A7%C3%A3o-access-violationsigsegv-em-tratarretornoemitir-centiproviderpas-%E2%80%94-itemsid-sem-nil-check/) — [categoria](https://www.projetoacbr.com.br/forum/forum/78-acbrlibposprinter/)
 - [ACBrLibBPe](https://www.projetoacbr.com.br/forum/topic/94849-acbrlibbpe/) — [categoria](https://www.projetoacbr.com.br/forum/forum/76-acbrlib/)
 - [WEBSERVICE SEFAZ/RS NFE](https://www.projetoacbr.com.br/forum/topic/94870-webservice-sefazrs-nfe/) — [categoria](https://www.projetoacbr.com.br/forum/forum/65-d%C3%BAvidas-n%C3%A3o-relacionadas-ao-acbr/)
@@ -1356,7 +1355,7 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [Erro 865 - Rejeição: Total dos pagamentos menor que o total da nota](https://www.projetoacbr.com.br/forum/topic/96858-erro-865-rejei%C3%A7%C3%A3o-total-dos-pagamentos-menor-que-o-total-da-nota/) — [categoria](https://www.projetoacbr.com.br/forum/forum/49-nfc-e-nota-fiscal-do-consumidor-eletr%C3%B4nica/)
 - [Erro ao obter token, Acesso indisponível a partir da sua localização.](https://www.projetoacbr.com.br/forum/topic/96864-erro-ao-obter-token-acesso-indispon%C3%ADvel-a-partir-da-sua-localiza%C3%A7%C3%A3o/) — [categoria](https://www.projetoacbr.com.br/forum/forum/99-acbr-api/)
 - [Alíquotas de IBS e CBS muda em janeiro ou só março?](https://www.projetoacbr.com.br/forum/topic/96866-al%C3%ADquotas-de-ibs-e-cbs-muda-em-janeiro-ou-s%C3%B3-mar%C3%A7o/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
-- [QA pré-release de DANFE/DANFSe (NT 2026.010): benchmark, demo grátis e 1 par sem custo](https://www.projetoacbr.com.br/forum/topic/96870-qa-pr%C3%A9-release-de-danfedanfse-nt-2026010-benchmark-demo-gr%C3%A1tis-e-1-par-sem-custo/) — [categoria](https://www.projetoacbr.com.br/forum/forum/62-outros-assuntos/)
+- [QA pré-release de DANFE/DANFSe (NT 2026.010): benchmark, demo grátis e 1 par sem custo](https://www.projetoacbr.com.br/forum/topic/96870-qa-pr%C3%A9-release-de-danfedanfse-nt-2026010-benchmark-demo-gr%C3%A1tis-e-1-par-sem-custo/) — [categoria](https://www.projetoacbr.com.br/forum/forum/14-classificados/)
 - [CIOT Tac-Agregado ANTT](https://www.projetoacbr.com.br/forum/topic/96872-ciot-tac-agregado-antt/) — [categoria](https://www.projetoacbr.com.br/forum/forum/37-f%C3%B3rum-aberto-acbr/)
 - [Como configurar o leiaute da DANFE Reforma Tributária (NT 2026.010) nas soluções ACBr](https://www.projetoacbr.com.br/forum/topic/96879-como-configurar-o-leiaute-da-danfe-reforma-tribut%C3%A1ria-nt-2026010-nas-solu%C3%A7%C3%B5es-acbr/) — [categoria](https://www.projetoacbr.com.br/forum/forum/73-nf-enfc-e/)
 - [ACBrNFSeX passa a usar a versão 1.02 da NFS-e Padrão Nacional usando Params](https://www.projetoacbr.com.br/forum/topic/96881-acbrnfsex-passa-a-usar-a-vers%C3%A3o-102-da-nfs-e-padr%C3%A3o-nacional-usando-params/) — [categoria](https://www.projetoacbr.com.br/forum/forum/36-acbrnfse/)
@@ -1388,6 +1387,8 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [Publicada Nota Técnica adicionando campos de valor final na CTe (NT 2027.001 v1.00)](https://www.projetoacbr.com.br/forum/topic/96928-publicada-nota-t%C3%A9cnica-adicionando-campos-de-valor-final-na-cte-nt-2027001-v100/) — [categoria](https://www.projetoacbr.com.br/forum/forum/35-not%C3%ADcias-do-acbr/)
 - [Publicado Informe Técnico adicionando novo cClassTrib para múltiplos DF-es (IT 2027.001 v1.00)](https://www.projetoacbr.com.br/forum/topic/96929-publicado-informe-t%C3%A9cnico-adicionando-novo-cclasstrib-para-m%C3%BAltiplos-df-es-it-2027001-v100/) — [categoria](https://www.projetoacbr.com.br/forum/forum/37-f%C3%B3rum-aberto-acbr/)
 - [Redução Z Daruma](https://www.projetoacbr.com.br/forum/topic/9723-redu%C3%A7%C3%A3o-z-daruma/) — [categoria](https://www.projetoacbr.com.br/forum/forum/43-vb6-activex/)
+- [Banco de produtos com GTIN, NCM e sugestão de IBS/CBS para importar no seu PDV/ERP](https://www.projetoacbr.com.br/forum/topic/96931-banco-de-produtos-com-gtin-ncm-e-sugest%C3%A3o-de-ibscbs-para-importar-no-seu-pdverp/) — [categoria](https://www.projetoacbr.com.br/forum/forum/62-outros-assuntos/)
+- [Emissor de Nfse](https://www.projetoacbr.com.br/forum/topic/94824-emissor-de-nfse/) — [categoria](https://www.projetoacbr.com.br/forum/forum/14-classificados/)
 - [Nova integração com o C6: emissão de Boletos Híbridos já está disponivel para testes.](https://www.projetoacbr.com.br/forum/topic/94397-nova-integra%C3%A7%C3%A3o-com-o-c6-emiss%C3%A3o-de-boletos-h%C3%ADbridos-j%C3%A1-est%C3%A1-disponivel-para-testes/) — [categoria](https://www.projetoacbr.com.br/forum/forum/35-not%C3%ADcias-do-acbr/)
 - [DANFe com as informações da Reforma Tributária sendo implementado nas soluções ACBr!](https://www.projetoacbr.com.br/forum/topic/95527-danfe-com-as-informa%C3%A7%C3%B5es-da-reforma-tribut%C3%A1ria-sendo-implementado-nas-solu%C3%A7%C3%B5es-acbr/) — [categoria](https://www.projetoacbr.com.br/forum/forum/35-not%C3%ADcias-do-acbr/)
 - [Publicada Nota Técnica trazendo regras transitórias para o DANFe com os campos da Reforma Tributária (Nota Técnica 2026.010 v1.10)](https://www.projetoacbr.com.br/forum/topic/96466-publicada-nota-t%C3%A9cnica-trazendo-regras-transit%C3%B3rias-para-o-danfe-com-os-campos-da-reforma-tribut%C3%A1ria-nota-t%C3%A9cnica-2026010-v110/) — [categoria](https://www.projetoacbr.com.br/forum/forum/35-not%C3%ADcias-do-acbr/)

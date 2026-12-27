@@ -2,7 +2,7 @@
 
 > **Espelho comunitário não oficial.** Este índice contém somente títulos e links públicos. Não reproduz mensagens nem representa orientação oficial do Projeto ACBr.
 
-Última consulta: **2026-12-27 13:24 UTC** · Categorias descobertas: **118** · Tópicos indexados: **2029**.
+Última consulta: **2026-12-27 22:19 UTC** · Categorias descobertas: **118** · Tópicos indexados: **2029**.
 
 ## Categorias públicas
 
@@ -1276,7 +1276,7 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [Grupo PAA - Provedor de assinatura e autorização não gerado pelo ACBR](https://www.projetoacbr.com.br/forum/topic/96683-grupo-paa-provedor-de-assinatura-e-autoriza%C3%A7%C3%A3o-n%C3%A3o-gerado-pelo-acbr/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
 - [\[ACBR-10487\] Contribuição: Não aplicava configurações de proxy](https://www.projetoacbr.com.br/forum/topic/96689-acbr-10487-contribui%C3%A7%C3%A3o-n%C3%A3o-aplicava-configura%C3%A7%C3%B5es-de-proxy/) — [categoria](https://www.projetoacbr.com.br/forum/forum/8-acbrboleto/)
 - [Base icms - ibs/cbs](https://www.projetoacbr.com.br/forum/topic/96690-base-icms-ibscbs/) — [categoria](https://www.projetoacbr.com.br/forum/forum/5-legisla%C3%A7%C3%A3o-fiscal-e-tribut%C3%A1ria/)
-- [NFSe Acbrnfsex Goiania provedor Issnet Erro ELEMENT '{HTTP://WWW.SPED.FAZENDA.GOV.BR/NFSE}GERARNFSEENVIO](https://www.projetoacbr.com.br/forum/topic/96691-nfse-acbrnfsex-goiania-provedor-issnet-erro-element-httpwwwspedfazendagovbrnfsegerarnfseenvio/) — [categoria](https://www.projetoacbr.com.br/forum/forum/36-acbrnfse/)
+- [NFSe Acbrnfsex Goiania provedor Issnet Erro ELEMENT '{HTTP://WWW.SPED.FAZENDA.GOV.BR/NFSE}GERARNFSEENVIO](https://www.projetoacbr.com.br/forum/topic/96691-nfse-acbrnfsex-goiania-provedor-issnet-erro-element-httpwwwspedfazendagovbrnfsegerarnfseenvio/) — [categoria](https://www.projetoacbr.com.br/forum/forum/57-acbrdfe/)
 - [Erro de Homologação no Paraná NFc-e não pode referenciar documento fiscal. \[nltem1\]](https://www.projetoacbr.com.br/forum/topic/96692-erro-de-homologa%C3%A7%C3%A3o-no-paran%C3%A1-nfc-e-n%C3%A3o-pode-referenciar-documento-fiscal-nltem1/) — [categoria](https://www.projetoacbr.com.br/forum/forum/49-nfc-e-nota-fiscal-do-consumidor-eletr%C3%B4nica/)
 - [emissao nfce com retorno erro CStat=1033, alguém pode me ajudar](https://www.projetoacbr.com.br/forum/topic/96695-emissao-nfce-com-retorno-erro-cstat1033-algu%C3%A9m-pode-me-ajudar/) — [categoria](https://www.projetoacbr.com.br/forum/forum/49-nfc-e-nota-fiscal-do-consumidor-eletr%C3%B4nica/)
 - [\[ACBR-10486\] \[ACBrCTe\] Tag <vTotDFe> omitida quando valor = 0.00 (CT-e Complementar de ICMS) - Rejeição 360](https://www.projetoacbr.com.br/forum/topic/96697-acbr-10486-acbrcte-tag-omitida-quando-valor-000-ct-e-complementar-de-icms-rejei%C3%A7%C3%A3o-360/) — [categoria](https://www.projetoacbr.com.br/forum/forum/6-acbrcte/)
@@ -1386,7 +1386,7 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [Publicado Informe Técnico adicionando novo cClassTrib para múltiplos DF-es (IT 2027.001 v1.00)](https://www.projetoacbr.com.br/forum/topic/96929-publicado-informe-t%C3%A9cnico-adicionando-novo-cclasstrib-para-m%C3%BAltiplos-df-es-it-2027001-v100/) — [categoria](https://www.projetoacbr.com.br/forum/forum/37-f%C3%B3rum-aberto-acbr/)
 - [Banco de produtos com GTIN, NCM e sugestão de IBS/CBS para importar no seu PDV/ERP](https://www.projetoacbr.com.br/forum/topic/96931-banco-de-produtos-com-gtin-ncm-e-sugest%C3%A3o-de-ibscbs-para-importar-no-seu-pdverp/) — [categoria](https://www.projetoacbr.com.br/forum/forum/62-outros-assuntos/)
 - [\[DANFE RTC / FPDF\] Retorno não inicializado em TACBrDFeDANFeReport.ManterXPedNItemPed ao compilar com -gt (Lazarus / Free Pascal)](https://www.projetoacbr.com.br/forum/topic/96938-danfe-rtc-fpdf-retorno-n%C3%A3o-inicializado-em-tacbrdfedanfereportmanterxpednitemped-ao-compilar-com-gt-lazarus-free-pascal/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
-- [Atualizar Repositório para possibilitar emissão de NFS-e de Exportação de Serviço para São Paulo, SP](https://www.projetoacbr.com.br/forum/topic/96939-atualizar-reposit%C3%B3rio-para-possibilitar-emiss%C3%A3o-de-nfs-e-de-exporta%C3%A7%C3%A3o-de-servi%C3%A7o-para-s%C3%A3o-paulo-sp/) — [categoria](https://www.projetoacbr.com.br/forum/forum/57-acbrdfe/)
+- [Atualizar Repositório para possibilitar emissão de NFS-e de Exportação de Serviço para São Paulo, SP](https://www.projetoacbr.com.br/forum/topic/96939-atualizar-reposit%C3%B3rio-para-possibilitar-emiss%C3%A3o-de-nfs-e-de-exporta%C3%A7%C3%A3o-de-servi%C3%A7o-para-s%C3%A3o-paulo-sp/) — [categoria](https://www.projetoacbr.com.br/forum/forum/36-acbrnfse/)
 - [Redução Z Daruma](https://www.projetoacbr.com.br/forum/topic/9723-redu%C3%A7%C3%A3o-z-daruma/) — [categoria](https://www.projetoacbr.com.br/forum/forum/43-vb6-activex/)
 - [NFSe - Provedor SigISSWeb - Santa Bárbara D'oeste -](https://www.projetoacbr.com.br/forum/topic/93495-nfse-provedor-sigissweb-santa-b%C3%A1rbara-doeste/) — [categoria](https://www.projetoacbr.com.br/forum/forum/36-acbrnfse/)
 - [Não esta Gerando ibssn e cbssn](https://www.projetoacbr.com.br/forum/topic/96674-n%C3%A3o-esta-gerando-ibssn-e-cbssn/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)

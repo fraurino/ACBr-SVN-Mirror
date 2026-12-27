@@ -2,7 +2,7 @@
 
 > **Espelho comunitário não oficial.** Este índice contém somente títulos e links públicos. Não reproduz mensagens nem representa orientação oficial do Projeto ACBr.
 
-Última consulta: **2026-12-26 21:53 UTC** · Categorias descobertas: **118** · Tópicos indexados: **2029**.
+Última consulta: **2026-12-27 05:50 UTC** · Categorias descobertas: **118** · Tópicos indexados: **2029**.
 
 ## Categorias públicas
 
@@ -1385,9 +1385,9 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [Publicada Nota Técnica adicionando campos de valor final na CTe (NT 2027.001 v1.00)](https://www.projetoacbr.com.br/forum/topic/96928-publicada-nota-t%C3%A9cnica-adicionando-campos-de-valor-final-na-cte-nt-2027001-v100/) — [categoria](https://www.projetoacbr.com.br/forum/forum/35-not%C3%ADcias-do-acbr/)
 - [Publicado Informe Técnico adicionando novo cClassTrib para múltiplos DF-es (IT 2027.001 v1.00)](https://www.projetoacbr.com.br/forum/topic/96929-publicado-informe-t%C3%A9cnico-adicionando-novo-cclasstrib-para-m%C3%BAltiplos-df-es-it-2027001-v100/) — [categoria](https://www.projetoacbr.com.br/forum/forum/37-f%C3%B3rum-aberto-acbr/)
 - [Banco de produtos com GTIN, NCM e sugestão de IBS/CBS para importar no seu PDV/ERP](https://www.projetoacbr.com.br/forum/topic/96931-banco-de-produtos-com-gtin-ncm-e-sugest%C3%A3o-de-ibscbs-para-importar-no-seu-pdverp/) — [categoria](https://www.projetoacbr.com.br/forum/forum/62-outros-assuntos/)
-- [Redução Z Daruma](https://www.projetoacbr.com.br/forum/topic/9723-redu%C3%A7%C3%A3o-z-daruma/) — [categoria](https://www.projetoacbr.com.br/forum/forum/43-vb6-activex/)
-- [Atualizar Repositório para possibilitar emissão de NFS-e de Exportação de Serviço para São Paulo, SP](https://www.projetoacbr.com.br/forum/topic/96939-atualizar-reposit%C3%B3rio-para-possibilitar-emiss%C3%A3o-de-nfs-e-de-exporta%C3%A7%C3%A3o-de-servi%C3%A7o-para-s%C3%A3o-paulo-sp/) — [categoria](https://www.projetoacbr.com.br/forum/forum/57-acbrdfe/)
 - [\[DANFE RTC / FPDF\] Retorno não inicializado em TACBrDFeDANFeReport.ManterXPedNItemPed ao compilar com -gt (Lazarus / Free Pascal)](https://www.projetoacbr.com.br/forum/topic/96938-danfe-rtc-fpdf-retorno-n%C3%A3o-inicializado-em-tacbrdfedanfereportmanterxpednitemped-ao-compilar-com-gt-lazarus-free-pascal/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
+- [Atualizar Repositório para possibilitar emissão de NFS-e de Exportação de Serviço para São Paulo, SP](https://www.projetoacbr.com.br/forum/topic/96939-atualizar-reposit%C3%B3rio-para-possibilitar-emiss%C3%A3o-de-nfs-e-de-exporta%C3%A7%C3%A3o-de-servi%C3%A7o-para-s%C3%A3o-paulo-sp/) — [categoria](https://www.projetoacbr.com.br/forum/forum/57-acbrdfe/)
+- [Redução Z Daruma](https://www.projetoacbr.com.br/forum/topic/9723-redu%C3%A7%C3%A3o-z-daruma/) — [categoria](https://www.projetoacbr.com.br/forum/forum/43-vb6-activex/)
 - [NFSe - Provedor SigISSWeb - Santa Bárbara D'oeste -](https://www.projetoacbr.com.br/forum/topic/93495-nfse-provedor-sigissweb-santa-b%C3%A1rbara-doeste/) — [categoria](https://www.projetoacbr.com.br/forum/forum/36-acbrnfse/)
 - [Não esta Gerando ibssn e cbssn](https://www.projetoacbr.com.br/forum/topic/96674-n%C3%A3o-esta-gerando-ibssn-e-cbssn/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
 - [Emissor de Nfse](https://www.projetoacbr.com.br/forum/topic/94824-emissor-de-nfse/) — [categoria](https://www.projetoacbr.com.br/forum/forum/14-classificados/)

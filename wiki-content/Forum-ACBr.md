@@ -2,7 +2,7 @@
 
 > **Espelho comunitário não oficial.** Este índice contém somente títulos e links públicos. Não reproduz mensagens nem representa orientação oficial do Projeto ACBr.
 
-Última consulta: **2026-12-31 19:53 UTC** · Categorias descobertas: **118** · Tópicos indexados: **2076**.
+Última consulta: **2027-01-01 06:59 UTC** · Categorias descobertas: **118** · Tópicos indexados: **2077**.
 
 ## Categorias públicas
 
@@ -1385,9 +1385,10 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [NF-e: evento 112150 por INI grava dPrevEntrega como 1899-12-30 no Linux (com correção proposta)](https://www.projetoacbr.com.br/forum/topic/96999-nf-e-evento-112150-por-ini-grava-dpreventrega-como-1899-12-30-no-linux-com-corre%C3%A7%C3%A3o-proposta/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
 - [NFSeX Padrão Nacional: NFS-e já autorizada com vDedRed não carrega com a NT 009 ativa (com correção proposta)](https://www.projetoacbr.com.br/forum/topic/97000-nfsex-padr%C3%A3o-nacional-nfs-e-j%C3%A1-autorizada-com-vdedred-n%C3%A3o-carrega-com-a-nt-009-ativa-com-corre%C3%A7%C3%A3o-proposta/) — [categoria](https://www.projetoacbr.com.br/forum/forum/57-acbrdfe/)
 - [ACBrLib MT no Windows: Access violation ao inicializar/finalizar em threads diferentes (falta o cmem, com correção proposta)](https://www.projetoacbr.com.br/forum/topic/97001-acbrlib-mt-no-windows-access-violation-ao-inicializarfinalizar-em-threads-diferentes-falta-o-cmem-com-corre%C3%A7%C3%A3o-proposta/) — [categoria](https://www.projetoacbr.com.br/forum/forum/76-acbrlib/)
-- [Redução Z Daruma](https://www.projetoacbr.com.br/forum/topic/9723-redu%C3%A7%C3%A3o-z-daruma/) — [categoria](https://www.projetoacbr.com.br/forum/forum/43-vb6-activex/)
 - [Publicado Ato Conjunto RFB/CGIBS dispondo sobre os efeitos da decisão do STF que adia o início da cobrança do IBS e da CBS para 01/03/2027 (Ato Conjunto RFB/CGIBS N.º 30/2026)](https://www.projetoacbr.com.br/forum/topic/97003-publicado-ato-conjunto-rfbcgibs-dispondo-sobre-os-efeitos-da-decis%C3%A3o-do-stf-que-adia-o-in%C3%ADcio-da-cobran%C3%A7a-do-ibs-e-da-cbs-para-01032027-ato-conjunto-rfbcgibs-n%C2%BA-302026/) — [categoria](https://www.projetoacbr.com.br/forum/forum/37-f%C3%B3rum-aberto-acbr/)
 - [\[ACBR-10606\]ACBrBoleto - Contribuição API Cobrança Bradesco](https://www.projetoacbr.com.br/forum/topic/97004-acbr-10606acbrboleto-contribui%C3%A7%C3%A3o-api-cobran%C3%A7a-bradesco/) — [categoria](https://www.projetoacbr.com.br/forum/forum/8-acbrboleto/)
+- [Redução Z Daruma](https://www.projetoacbr.com.br/forum/topic/9723-redu%C3%A7%C3%A3o-z-daruma/) — [categoria](https://www.projetoacbr.com.br/forum/forum/43-vb6-activex/)
+- [ACBrBoleto Banco do C6, filtros do TpConsulta (Consulta em Lista)](https://www.projetoacbr.com.br/forum/topic/97005-acbrboleto-banco-do-c6-filtros-do-tpconsulta-consulta-em-lista/) — [categoria](https://www.projetoacbr.com.br/forum/forum/98-boleto/)
 - [\[ACBR-9365\] Implementação da API Sisprime do Brasil (banco 084) no ACBrBoleto](https://www.projetoacbr.com.br/forum/topic/92229-acbr-9365-implementa%C3%A7%C3%A3o-da-api-sisprime-do-brasil-banco-084-no-acbrboleto/) — [categoria](https://www.projetoacbr.com.br/forum/forum/8-acbrboleto/)
 - [\[ACBR-10511\] Tamanho da Fonte do Danfe Layout Reforma Tributaria](https://www.projetoacbr.com.br/forum/topic/96256-acbr-10511-tamanho-da-fonte-do-danfe-layout-reforma-tributaria/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
 - [\[ACBR-10487\] Contribuição: Não aplicava configurações de proxy](https://www.projetoacbr.com.br/forum/topic/96689-acbr-10487-contribui%C3%A7%C3%A3o-n%C3%A3o-aplicava-configura%C3%A7%C3%B5es-de-proxy/) — [categoria](https://www.projetoacbr.com.br/forum/forum/8-acbrboleto/)

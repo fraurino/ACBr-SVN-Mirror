@@ -2,7 +2,7 @@
 
 > **Espelho comunitário não oficial.** Este índice contém somente títulos e links públicos. Não reproduz mensagens nem representa orientação oficial do Projeto ACBr.
 
-Última consulta: **2027-01-01 19:55 UTC** · Categorias descobertas: **118** · Tópicos indexados: **2078**.
+Última consulta: **2027-01-02 06:26 UTC** · Categorias descobertas: **118** · Tópicos indexados: **2079**.
 
 ## Categorias públicas
 
@@ -972,7 +972,6 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [Como configurar corretamente o componente para a emissão da NFS-e](https://www.projetoacbr.com.br/forum/topic/93679-como-configurar-corretamente-o-componente-para-a-emiss%C3%A3o-da-nfs-e/) — [categoria](https://www.projetoacbr.com.br/forum/forum/90-nfs-e/)
 - [\[ACBR-9669\] Ajuste nos headers da API Itaú — ACBrPIXPSPItau.pas](https://www.projetoacbr.com.br/forum/topic/93696-acbr-9669-ajuste-nos-headers-da-api-ita%C3%BA-%E2%80%94-acbrpixpspitaupas/) — [categoria](https://www.projetoacbr.com.br/forum/forum/95-d%C3%BAvidas-sobre-pix/)
 - [Componente ACBrPSPCrediSIS](https://www.projetoacbr.com.br/forum/topic/93717-componente-acbrpspcredisis/) — [categoria](https://www.projetoacbr.com.br/forum/forum/95-d%C3%BAvidas-sobre-pix/)
-- [\[ACBR-10194\]\[ACBR-9741\] API Boleto BB - indicadorAceiteTituloVencido](https://www.projetoacbr.com.br/forum/topic/93745-acbr-10194acbr-9741-api-boleto-bb-indicadoraceitetitulovencido/) — [categoria](https://www.projetoacbr.com.br/forum/forum/8-acbrboleto/)
 - [MARKETPLACE com ACBR](https://www.projetoacbr.com.br/forum/topic/93748-marketplace-com-acbr/) — [categoria](https://www.projetoacbr.com.br/forum/forum/65-d%C3%BAvidas-n%C3%A3o-relacionadas-ao-acbr/)
 - [O que pode ocorrer se continuar utilizando a versão 1.0 da DANFSE a partir de 03/08?](https://www.projetoacbr.com.br/forum/topic/93752-o-que-pode-ocorrer-se-continuar-utilizando-a-vers%C3%A3o-10-da-danfse-a-partir-de-0308/) — [categoria](https://www.projetoacbr.com.br/forum/forum/65-d%C3%BAvidas-n%C3%A3o-relacionadas-ao-acbr/)
 - [Nota Técnica 2026/001 - CTe - Como enviar comandos para o ACBrMonitorPlus gerar o grupo pgtoVinc?](https://www.projetoacbr.com.br/forum/topic/93755-nota-t%C3%A9cnica-2026001-cte-como-enviar-comandos-para-o-acbrmonitorplus-gerar-o-grupo-pgtovinc/) — [categoria](https://www.projetoacbr.com.br/forum/forum/6-acbrcte/)
@@ -1387,8 +1386,10 @@ A lista registra tópicos visíveis nas primeiras páginas das categorias consul
 - [Publicado Ato Conjunto RFB/CGIBS dispondo sobre os efeitos da decisão do STF que adia o início da cobrança do IBS e da CBS para 01/03/2027 (Ato Conjunto RFB/CGIBS N.º 30/2026)](https://www.projetoacbr.com.br/forum/topic/97003-publicado-ato-conjunto-rfbcgibs-dispondo-sobre-os-efeitos-da-decis%C3%A3o-do-stf-que-adia-o-in%C3%ADcio-da-cobran%C3%A7a-do-ibs-e-da-cbs-para-01032027-ato-conjunto-rfbcgibs-n%C2%BA-302026/) — [categoria](https://www.projetoacbr.com.br/forum/forum/37-f%C3%B3rum-aberto-acbr/)
 - [\[ACBR-10606\]ACBrBoleto - Contribuição API Cobrança Bradesco](https://www.projetoacbr.com.br/forum/topic/97004-acbr-10606acbrboleto-contribui%C3%A7%C3%A3o-api-cobran%C3%A7a-bradesco/) — [categoria](https://www.projetoacbr.com.br/forum/forum/8-acbrboleto/)
 - [ACBrBoleto Banco do C6, filtros do TpConsulta (Consulta em Lista)](https://www.projetoacbr.com.br/forum/topic/97005-acbrboleto-banco-do-c6-filtros-do-tpconsulta-consulta-em-lista/) — [categoria](https://www.projetoacbr.com.br/forum/forum/98-boleto/)
-- [Redução Z Daruma](https://www.projetoacbr.com.br/forum/topic/9723-redu%C3%A7%C3%A3o-z-daruma/) — [categoria](https://www.projetoacbr.com.br/forum/forum/43-vb6-activex/)
 - [NFe reforma tributaria](https://www.projetoacbr.com.br/forum/topic/97007-nfe-reforma-tributaria/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
+- [Redução Z Daruma](https://www.projetoacbr.com.br/forum/topic/9723-redu%C3%A7%C3%A3o-z-daruma/) — [categoria](https://www.projetoacbr.com.br/forum/forum/43-vb6-activex/)
+- [Boleto Sicredi CNAB 240 PIX Boleto EMV PIX Incorreto](https://www.projetoacbr.com.br/forum/topic/97008-boleto-sicredi-cnab-240-pix-boleto-emv-pix-incorreto/) — [categoria](https://www.projetoacbr.com.br/forum/forum/8-acbrboleto/)
+- [\[ACBR-10194\]\[ACBR-9741\] API Boleto BB - indicadorAceiteTituloVencido](https://www.projetoacbr.com.br/forum/topic/93745-acbr-10194acbr-9741-api-boleto-bb-indicadoraceitetitulovencido/) — [categoria](https://www.projetoacbr.com.br/forum/forum/8-acbrboleto/)
 - [\[ACBR-10488\] Impressão danfe no layout novo](https://www.projetoacbr.com.br/forum/topic/96682-acbr-10488-impress%C3%A3o-danfe-no-layout-novo/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
 - [\[ACBR-9365\] Implementação da API Sisprime do Brasil (banco 084) no ACBrBoleto](https://www.projetoacbr.com.br/forum/topic/92229-acbr-9365-implementa%C3%A7%C3%A3o-da-api-sisprime-do-brasil-banco-084-no-acbrboleto/) — [categoria](https://www.projetoacbr.com.br/forum/forum/8-acbrboleto/)
 - [\[ACBR-10511\] Tamanho da Fonte do Danfe Layout Reforma Tributaria](https://www.projetoacbr.com.br/forum/topic/96256-acbr-10511-tamanho-da-fonte-do-danfe-layout-reforma-tributaria/) — [categoria](https://www.projetoacbr.com.br/forum/forum/4-acbrnfe/)
